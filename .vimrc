@@ -20,3 +20,14 @@ set relativenumber
 
 " Cursor
 set cursorline
+
+" ==========================================
+" GENERAL stuuf to add
+" ==========================================
+
+set nocompatible
+set encoding=utf-8
+set hidden
+set undofile
+set mouse=
+set backspace=indent,eol,start
