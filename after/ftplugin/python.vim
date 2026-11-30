@@ -1,0 +1,11 @@
+" PYTHON CONFIGURATION
+
+setlocal tabstop=4
+setlocal shiftwidth=4
+setlocal softtabstop=4
+setlocal expandtab
+setlocal autoindent
+
+setlocal textwidth=88
+setlocal colorcolumn=88
+setlocal commentstring=#\ %s

@@ -1,0 +1,39 @@
+
+# Swap files
+*.swp
+*.swo
+*.swn
+
+# Backup files
+*~
+*.bak
+*.orig
+
+# Undo history
+*.un~
+
+# Session files
+Session.vim
+Sessionx.vim
+
+# Temporary files
+*.tmp
+*.temp
+
+# Tags databases
+tags
+tags.*
+
+# CoC generated files
+.coc/
+
+# Plugin installation directory (if locally managed)
+plugged/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
